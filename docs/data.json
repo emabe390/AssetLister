@@ -3,8 +3,8 @@
     "location": "Dal VI - Moon 1 - Republic Justice Department Tribunal",
     "total_hulls": 900,
     "distinct_types": 66,
-    "total_value": 22495388740.0,
-    "updated": "2026-12-04T22:53:30+00:00",
+    "total_value": 22480156620.0,
+    "updated": "2026-12-05T00:53:50+00:00",
     "hulls": [
         {
             "type_id": 621,
@@ -34,13 +34,13 @@
             "type_id": 597,
             "name": "Punisher",
             "quantity": 44,
-            "jita_sell": 399100.0
+            "jita_sell": 399000.0
         },
         {
             "type_id": 17634,
             "name": "Caracal Navy Issue",
             "quantity": 37,
-            "jita_sell": 39890000.0
+            "jita_sell": 39880000.0
         },
         {
             "type_id": 587,
@@ -55,22 +55,22 @@
             "jita_sell": 11340000.0
         },
         {
+            "type_id": 608,
+            "name": "Atron",
+            "quantity": 29,
+            "jita_sell": 425000.0
+        },
+        {
             "type_id": 628,
             "name": "Arbitrator",
             "quantity": 29,
             "jita_sell": 9040000.0
         },
         {
-            "type_id": 608,
-            "name": "Atron",
-            "quantity": 29,
-            "jita_sell": 424800.0
-        },
-        {
             "type_id": 622,
             "name": "Stabber",
             "quantity": 28,
-            "jita_sell": 11860000.0
+            "jita_sell": 11630000.0
         },
         {
             "type_id": 593,
@@ -100,7 +100,7 @@
             "type_id": 72872,
             "name": "Prophecy Navy Issue",
             "quantity": 22,
-            "jita_sell": 123300000.0
+            "jita_sell": 123200000.0
         },
         {
             "type_id": 29340,
@@ -124,7 +124,7 @@
             "type_id": 625,
             "name": "Augoror",
             "quantity": 20,
-            "jita_sell": 9690000.0
+            "jita_sell": 9679000.0
         },
         {
             "type_id": 672,
@@ -136,7 +136,7 @@
             "type_id": 91857,
             "name": "Corax Navy Issue",
             "quantity": 15,
-            "jita_sell": 23300000.0
+            "jita_sell": 23150000.0
         },
         {
             "type_id": 17841,
@@ -172,13 +172,13 @@
             "type_id": 37480,
             "name": "Bifrost",
             "quantity": 8,
-            "jita_sell": 47960000.0
+            "jita_sell": 47940000.0
         },
         {
             "type_id": 37454,
             "name": "Vigil Fleet Issue",
             "quantity": 7,
-            "jita_sell": 8213000.0
+            "jita_sell": 8212000.0
         },
         {
             "type_id": 627,
@@ -190,7 +190,7 @@
             "type_id": 644,
             "name": "Typhoon",
             "quantity": 6,
-            "jita_sell": 154100000.0
+            "jita_sell": 154000000.0
         },
         {
             "type_id": 33151,
@@ -205,16 +205,10 @@
             "jita_sell": 14880000.0
         },
         {
-            "type_id": 32880,
-            "name": "Venture",
-            "quantity": 5,
-            "jita_sell": 272100.0
-        },
-        {
             "type_id": 11134,
             "name": "Amarr Shuttle",
             "quantity": 5,
-            "jita_sell": 15180.0
+            "jita_sell": 15290.0
         },
         {
             "type_id": 3766,
@@ -226,13 +220,19 @@
             "type_id": 17713,
             "name": "Stabber Fleet Issue",
             "quantity": 5,
-            "jita_sell": 42380000.0
+            "jita_sell": 42360000.0
+        },
+        {
+            "type_id": 32880,
+            "name": "Venture",
+            "quantity": 5,
+            "jita_sell": 272900.0
         },
         {
             "type_id": 73794,
             "name": "Thrasher Fleet Issue",
             "quantity": 5,
-            "jita_sell": 18500000.0
+            "jita_sell": 18490000.0
         },
         {
             "type_id": 33153,
@@ -256,7 +256,7 @@
             "type_id": 37482,
             "name": "Stork",
             "quantity": 3,
-            "jita_sell": 35160000.0
+            "jita_sell": 35140000.0
         },
         {
             "type_id": 72811,
@@ -268,7 +268,7 @@
             "type_id": 11132,
             "name": "Minmatar Shuttle",
             "quantity": 3,
-            "jita_sell": 15980.0
+            "jita_sell": 15990.0
         },
         {
             "type_id": 11987,
@@ -298,25 +298,25 @@
             "type_id": 4310,
             "name": "Tornado",
             "quantity": 2,
-            "jita_sell": 64660000.0
+            "jita_sell": 64650000.0
         },
         {
             "type_id": 4306,
             "name": "Naga",
             "quantity": 2,
-            "jita_sell": 67570000.0
+            "jita_sell": 67560000.0
         },
         {
             "type_id": 29990,
             "name": "Loki",
             "quantity": 2,
-            "jita_sell": 254800000.0
+            "jita_sell": 254900000.0
         },
         {
             "type_id": 624,
             "name": "Maller",
             "quantity": 2,
-            "jita_sell": 12020000.0
+            "jita_sell": 12000000.0
         },
         {
             "type_id": 17812,
@@ -334,7 +334,7 @@
             "type_id": 29986,
             "name": "Legion",
             "quantity": 1,
-            "jita_sell": 239200000.0
+            "jita_sell": 239000000.0
         },
         {
             "type_id": 17718,
@@ -346,7 +346,7 @@
             "type_id": 32876,
             "name": "Corax",
             "quantity": 1,
-            "jita_sell": 619900.0
+            "jita_sell": 619800.0
         },
         {
             "type_id": 2161,
@@ -361,46 +361,46 @@
             "jita_sell": 152900000.0
         },
         {
+            "type_id": 17736,
+            "name": "Nightmare",
+            "quantity": 1,
+            "jita_sell": 924900000.0
+        },
+        {
+            "type_id": 17922,
+            "name": "Ashimmu",
+            "quantity": 1,
+            "jita_sell": 258100000.0
+        },
+        {
+            "type_id": 17703,
+            "name": "Imperial Navy Slicer",
+            "quantity": 1,
+            "jita_sell": 9077000.0
+        },
+        {
+            "type_id": 22440,
+            "name": "Panther",
+            "quantity": 1,
+            "jita_sell": 781000000.0
+        },
+        {
             "type_id": 11129,
             "name": "Gallente Shuttle",
             "quantity": 1,
             "jita_sell": 14530.0
         },
         {
-            "type_id": 17736,
-            "name": "Nightmare",
-            "quantity": 1,
-            "jita_sell": 924800000.0
-        },
-        {
-            "type_id": 17922,
-            "name": "Ashimmu",
-            "quantity": 1,
-            "jita_sell": 258200000.0
-        },
-        {
-            "type_id": 17703,
-            "name": "Imperial Navy Slicer",
-            "quantity": 1,
-            "jita_sell": 9078000.0
-        },
-        {
-            "type_id": 22440,
-            "name": "Panther",
-            "quantity": 1,
-            "jita_sell": 780900000.0
-        },
-        {
             "type_id": 22436,
             "name": "Widow",
             "quantity": 1,
-            "jita_sell": 852500000.0
+            "jita_sell": 850000000.0
         },
         {
             "type_id": 642,
             "name": "Apocalypse",
             "quantity": 1,
-            "jita_sell": 167500000.0
+            "jita_sell": 167200000.0
         }
     ]
 }
